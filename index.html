@@ -15,6 +15,7 @@
 <body>
     <header>
         <div class="navbar">
+            <div class="menu-toggle" id="menu-toggle">&#9776;</div>
             <div class="logo border">
             </div>
             <div class="nav-address border">
@@ -60,6 +61,28 @@
             </div>
         </div>
 
+        <div class="sidebar" id="sidebar">
+            <div class="s-nav-address border">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-sec">Country</p>
+                </div>
+            </div>
+            <div class="s-nav-lang">
+                <i class="fa-solid fa-flag-usa"></i>
+                <span class="sec">EN</span>
+                <div class="sm">
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+            </div>
+            <div class="s-nav-orders border">
+                <p><span class="fir">Returns</span></p>
+                <p class="sec">& Orders</p>
+            </div>
+            <button class="close-btn" id="close-btn">Close</button>
+            
+        </div>
         <div class="panel">
             <div class="panel-menu">
                 <i class="fa-solid fa-bars"></i>
@@ -176,6 +199,7 @@
             </div>
         </div>
     </footer>
+    <script src="./script.js"></script>
 </body>
 
 </html>

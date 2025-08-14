@@ -5,23 +5,18 @@
 }
 
 .navbar{
-    height: 60px;
+    height: max-content;
     background-color: #0f1111;
     color: white;
-    padding: 3px 7px;   
+    padding: 7px 3px;
     display: flex;
     align-items: center;
     justify-content: space-evenly;  
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 /* box - 1  */
-.nav-logo{
-    height: 60px;
-    min-width: 114px;
-    display: flex;
-    align-items: center;
-}
 .logo{
     background: url(Resources/clone.png) no-repeat;
     background-position: center;
@@ -39,8 +34,7 @@
 
 
 /* box -2 */
-.nav-address{
-    width: max-content;
+.nav-address, .s-nav-address{
     min-width: max-content;
 }
 .add-icon{
@@ -51,7 +45,7 @@
 .add-first{
     font-size: 0.7rem;
     color: #cccccc;
-    margin-left: 15px;
+    padding-left: 16px;
 }
 .add-sec{
     font-size: 0.9rem;
@@ -94,7 +88,7 @@
 }
 
 /* box -4 */
-.nav-lang{
+.nav-lang, .s-nav-lang{
     display: flex;
     align-items: baseline;
     gap: 5px;
@@ -108,9 +102,10 @@
 .nav-signin{
     min-width: max-content;
 }
-.nav-orders{
+.nav-orders, .s-nav-orders{
     width: max-content;
     min-width: max-content;
+
 }
 .nav-cart{
     min-width: max-content;
@@ -129,13 +124,14 @@
 
 /* panel */
 .panel{
-    height: 39px;
-    padding-left: 15px;
+    height: fit-content;
+    padding: 10px 0 10px 15px;
     display: flex;
     align-items: center;
     gap: 17px;
     background-color: #222f3d;
     color: white;
+    flex-wrap: wrap;
 }
 .panel-menu{
     display: flex;
@@ -187,7 +183,7 @@ min-width: fit-content;
 /* shop section */
 .category-section{
     display: grid;
-    grid-template-columns: repeat(4, minmax(266px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(266px, 1fr));
     grid-template-rows: 400px 400px;
     gap: 19px;
     margin: 0 20px;
@@ -239,4 +235,51 @@ min-width: fit-content;
     font-size: 1rem;
     margin: 1px 0;
     font-weight: bold;
+}
+
+.menu-toggle{
+    display: none;
+    cursor: pointer;
+}
+.sidebar{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 180px;
+    display: none;
+    align-items: start;
+    flex-direction: column;
+    gap: 25px;
+    padding: 25px 0;
+    padding-left: 25px;
+    color: white;
+    background-color: #000;
+    overflow: hidden;
+}
+.close-btn{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+@media only screen and (max-width: 600px) {
+    .nav-lang{
+        display: none;
+    }
+    .nav-orders{
+        display: none;
+    }
+    .nav-address{
+        display: none;
+    }
+    .nav-search{
+        order: 99;
+    }
+    .menu-toggle{
+        display: block;
+    }
+    .hero{
+        background-position: center;
+        background-size: 500px;
+        background-repeat: no-repeat;
+    }
 }
